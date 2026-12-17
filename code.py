@@ -17,11 +17,11 @@ CLASS_COLORS = {
     "boots": (0, 255, 127),
     "no_gloves": (0, 0, 255),
     "goggles": (0, 255, 255),
-    "no_goggles": (255, 0, 255),
-    "fork_lift": (255, 0, 0),
+    "no_helmet": (255, 0, 255),
     "gloves": (0, 255, 0),
-    "no_boots":(255, 74, 86),
-    "no_construction_vest": (92, 0, 204)
+    "no_boats":(0, 75, 255),
+    "no_vest": (80, 113, 255),
+    "no_goggles": (99, 149, 0)
 }
 
 def draw_detection(frame, x, y, w, h, label, confidence, color):
